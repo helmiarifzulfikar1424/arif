@@ -1,0 +1,69 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    padding: 0px;
+    background-color: antiquewhite;
+}
+.myimage{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 25px;
+    
+}
+.x-image{
+    border-radius: 85px;
+    width: 170px;
+    height: 170px;
+
+}
+.lineup{
+    display: flex;
+    font-size: 15px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    
+}
+.x-icon{
+    border-radius: 100px;
+    width: 100px;
+    height: 70px;
+}
+.icon-set{
+    display: flex;
+    font-size: 13px;
+    justify-content: center;
+    text-align: center;
+    margin-top: 0px;
+    color: black;
+}
+.table{
+    border-collapse: collapse;
+    margin-top: 20px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;
+}
+.table th,
+.table td{
+    border:1px solid black;
+    padding: 8px 12px;
+    text-align: left;
+}
+.x-footer{
+    display: flex;
+    padding-bottom: 25px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 90px;
+    color: aliceblue;
+    background-color: black;
+}
