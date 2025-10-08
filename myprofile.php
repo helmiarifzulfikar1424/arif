@@ -31,7 +31,8 @@
     <div class="icon">
         <a href="https://github.com/helmiarifzulfikar1424" target="_blank">
             <img src="logo/github2.jpeg"class="x-icon">
-            <h3 class="icon-set">github</h3></a>
+            <h3 class="icon-set">github</h3>
+        </a>
         <a href="https://www.instagram.com/helmiarif_077?igsh=YzlxbzZ6NDNtb2tj&utm_source=qr" target="_blank">
             <img src="logo/insta.jpg.png" class="x-icon">
             <h3 class="icon-set">Instagram</h3></a>
